@@ -7,6 +7,13 @@ description: Use when defining or revising functional scope in requirements or d
 
 In a single-user AI-agent design workflow, apply the scope decision when considering whether to add, keep, simplify, or remove a feature, user operation, mode, or behavior.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 機能の導入・維持・撤去を決める |
+| 設計 | 機能・操作・モードの採否を設計する |
+
 ## Core rule
 
 Choose the simplest functional scope that satisfies current user decisions and established requirements.
